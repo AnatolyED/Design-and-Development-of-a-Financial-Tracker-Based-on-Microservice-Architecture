@@ -1,0 +1,63 @@
+# IDEs
+.idea/
+.vscode/
+*.sln.iml
+*.code-workspace
+*.env
+
+# Rider & ReSharper
+.idea/
+.idea_modules/
+*.DotSettings.user
+_ReSharper*/
+*.[Rr]e[Ss]harper
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build output
+bin/
+obj/
+[Bb]uild/
+[Ll]og/
+artifacts/
+publish/
+
+# NuGet
+*.nupkg
+packages/
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+
+# Coverage & test results
+TestResults/
+*.coverage
+*.coveragexml
+*.dotCover
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.log
+*.swp
+*.db
+*.sqlite
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Rider-generated database
+.idea/**/dataSources/
+.idea/**/dataSources.local.xml
+.idea/**/dataSources.xml
+.idea/**/dataSources.settings.xml
+.idea/**/dataSources.*
+.idea/**/sqlDataSources.xml
+.idea/**/dynamic.xml
+.idea/**/uiDesigner.xml
